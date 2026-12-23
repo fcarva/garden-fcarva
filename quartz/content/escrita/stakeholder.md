@@ -104,8 +104,4 @@ But once we start to pull off that line and think about civil society solutions,
 ![[Pasted image 20251212174454.png]]
 I'll close there. Looking forward to a discussion
 
-![[Pasted image 20251212174521.png]]Estou simplificando o site para escrever mais e editar menos.
-
-Um layout calmo reduz ruido e destaca o texto.
-
-A meta daqui em diante e publicar notas curtas com consistencia.
+![[Pasted image 20251212174521.png]]
