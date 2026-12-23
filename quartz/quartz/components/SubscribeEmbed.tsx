@@ -25,7 +25,7 @@ const SubscribeEmbed: QuartzComponent = ({ fileData, displayClass }: QuartzCompo
         <a href={subscribeHref}>Receive my updates</a>
       </p>
       <p class="subscribe-copy">
-        Follow me via email, <a href={rssHref}>RSS</a>, <a href="https://x.com/fcarva">Twitter</a>,
+        Follow me via email, <a href={rssHref}>RSS</a>, <a href="https://x.com/fcarvaeth">Twitter</a>,
         and <a href={aboutHref}>other options</a>
       </p>
       <form

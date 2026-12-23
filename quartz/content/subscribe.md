@@ -7,7 +7,7 @@ socialImage: og-image.jpg
 <section class="subscribe-embed subscribe-page">
   <p class="subscribe-kicker">Receive my updates</p>
   <p class="subscribe-copy">
-    Follow me via email, <a href="/index.xml">RSS</a>, <a href="https://x.com/fcarva">Twitter</a>,
+    Follow me via email, <a href="/index.xml">RSS</a>, <a href="https://x.com/fcarvaeth">Twitter</a>,
     and <a href="/sobre">other options</a>
   </p>
   <form
