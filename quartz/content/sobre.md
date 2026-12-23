@@ -1,12 +1,17 @@
 ---
 title: Sobre
-description: Quem eu sou, o que escrevo e como acompanhar as atualizacoes do garden.
+description: Quem eu sou, o que estudo e como acompanhar as atualizações do site.
 socialImage: og-image.jpg
 ---
 ## Sobre mim
 
-Sou Felipe. Você também pode me conhecer como *fcarva*, mestrando em Economia pela UFES. Trabalho com a [Precious Plastic Espírito Santo](https://www.instagram.com/preciousplastic.es/), [Gnars DAO](https://gnars.com/), [Zine Protocol](https://x.com/zineprotocol) e [Dádiva](https://dadiva.gitbook.io/). Anteriormente, [Precious Noggles](https://www.preciousplastic.com/noggles).
+Sou Felipe. Você também pode me conhecer como *fcarva*. Faço mestrado em Economia na UFES.
 
+Estudo bens públicos, economia comportamental e desenho de mecanismos. Quero entender como as pessoas decidem juntas o que financiar. Um começo é o meu [guia para o financiamento quadrático](/escrita/financiamento-quadrático).
+
+Faço parte da [Precious Plastic Espírito Santo](https://www.instagram.com/preciousplastic.es/). Meus outros projetos são o [Zine Protocol](https://zine-protocol.vercel.app) e a [Dádiva](https://dadiva.gitbook.io/). Antes, participei do [Precious Noggles](https://www.preciousplastic.com/noggles).
+
+Também escrevo poesia e gosto de zines.
 
 ### Explore
 
@@ -16,14 +21,13 @@ Sou Felipe. Você também pode me conhecer como *fcarva*, mestrando em Economia 
 - [Projetos](/projects)
 - [Agora](/agora)
 
-
 ## Em outros lugares
 
-Você pode acompanhar atualizações por:
+Você pode acompanhar as atualizações por:
 
+- [E-mail](/subscribe)
 - [RSS](/index.xml)
-- [GitHub](https://github.com/fcarva)
-- X: [@fcarva.eth](https://x.com/fcarvaeth)
+- X: [@fcarvaeth](https://x.com/fcarvaeth)
 - GitHub: [@fcarva](https://github.com/fcarva)
 - Instagram: [@fcarva](https://www.instagram.com/fcarva)
 
@@ -31,4 +35,3 @@ Você pode acompanhar atualizações por:
 
 ![[unnamed.jpg]]
 *Favela (1965) — Heitor dos Prazeres. óleo sobre tela.*
-

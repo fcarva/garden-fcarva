@@ -1,9 +1,9 @@
 ---
-title: Projects
-description: Projetos em andamento no meu garden de escrita, design e pesquisa.
+title: Projetos
+description: Projetos de que participo ou participei.
 socialImage: og-image.jpg
 ---
-
-- **Quartz Garden** - site e sistema de notas para publicacao continua.
-- **Design Notes** - colecao publica de ensaios sobre produto e interface.
-- **Research Atlas** - mapa de referencias para projetos de longo prazo.
+- **[Precious Plastic Espírito Santo](https://www.instagram.com/preciousplastic.es/)**: reciclagem de plástico e educação ambiental no Espírito Santo.
+- **[Zine Protocol](https://zine-protocol.vercel.app)**: plataforma aberta para ler e apoiar zines.
+- **[Dádiva](https://dadiva.gitbook.io/)**: comunidade para dar, receber e retribuir a projetos de bens públicos no Brasil.
+- **[Precious Noggles](https://www.preciousplastic.com/noggles)**: óculos de plástico reciclado, com molde aberto. Projeto anterior.
